@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mixed Frames Example</title>
+</head>
+<body bgcolor="lightblue">
+    <!-- First divide page into 2 rows -->
+<frameset rows="20%,80%">
+
+    <!-- Top Frame -->
+    <frame src="header.html" name="header">
+        <h2 align="center">My Website Header</h2>
+
+    <!-- Bottom section divided into columns -->
+    <frameset cols="30%,70%">
+    
+    <!-- Left Frame -->
+    <frame src="menu.html" name="menu">
+    <h3>Menu</h3>
+    <a href="home.html" target="content">Home</a><br>
+    <a href="about.html" target="content">About</a><br>
+    <a href="contact.html" target="content">Contact</a>
+
+    <!-- Right Frame -->
+    <frame src="content.html" name="content">
+    <h3>Main Content Area</h3>
+    <p>This is the right-side content section.</p>
+
+    </frameset>
+
+</frameset>
+
+</body>
+</html>

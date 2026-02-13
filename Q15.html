@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback Form with Rating</title>
+</head>
+<body>
+    <h2>Customer Feedback Form</h2>
+
+    <form>
+        <!-- Name -->
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name" required>
+        <br><br>
+
+        <!-- Feedback Message -->
+        <label for="feedback">Your Feedback:</label><br>
+        <textarea id="feedback" name="feedback" rows="4" cols="40" 
+                  placeholder="Write your feedback here..." required></textarea>
+        <br><br>
+
+        <!-- Rating Options -->
+        <label>Rate Our Service:</label><br>
+
+        <input type="radio" id="excellent" name="rating" value="Excellent" required>
+        <label for="excellent">Excellent</label><br>
+
+        <input type="radio" id="good" name="rating" value="Good">
+        <label for="good">Good</label><br>
+
+        <input type="radio" id="average" name="rating" value="Average">
+        <label for="average">Average</label><br>
+
+        <input type="radio" id="poor" name="rating" value="Poor">
+        <label for="poor">Poor</label><br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Submit Feedback">
+    </form>
+
+</body>
+</html>
+

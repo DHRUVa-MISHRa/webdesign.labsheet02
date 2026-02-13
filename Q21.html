@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frame Layout</title>
+</head>
+<body bgcolor="#f4f4f4" >
+    <frameset cols="25%, 75%">
+    <frame src="nav.html" name="menu">
+        <h3>Menu</h3>
+    <ul>
+        <li><a href="content.html" target="main">Home</a></li>
+        <li><a href="https://www.google.com" target="main">Google</a></li>
+        <li><a href="https://www.wikipedia.org" target="main">Wikipedia</a></li>
+    </ul>
+    <frame src="content.html" name="main">
+        <h1>Welcome to the Main Content</h1>
+    <p>Click the links in the sidebar to change what you see here!</p>
+    <noframes>
+        <body>Your browser does not support frames.</body>
+    </noframes>
+</frameset>
+</body>
+</html>
